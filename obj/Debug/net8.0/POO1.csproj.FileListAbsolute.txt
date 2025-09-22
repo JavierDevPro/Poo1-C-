@@ -1,0 +1,14 @@
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/bin/Debug/net8.0/POO1
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/bin/Debug/net8.0/POO1.deps.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/bin/Debug/net8.0/POO1.runtimeconfig.json
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/bin/Debug/net8.0/POO1.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/bin/Debug/net8.0/POO1.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/POO1.GeneratedMSBuildEditorConfig.editorconfig
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/POO1.AssemblyInfoInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/POO1.AssemblyInfo.cs
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/POO1.csproj.CoreCompileInputs.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/POO1.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/refint/POO1.dll
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/POO1.pdb
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/POO1.genruntimeconfig.cache
+/home/javierdev/Escritorio/JavierDevMañana/C#/EjerciciosS3D1/POO1/POO1/obj/Debug/net8.0/ref/POO1.dll
